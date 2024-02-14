@@ -1,1 +1,0 @@
-# Weekly nerd: Fenna vd berg
