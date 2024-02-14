@@ -1,4 +1,4 @@
-# Weekly nerd: Fenna vd berg
+# Weekly nerd: Fenna de Wilde
 
 creative developer, houd van designen, werkt bjii een noorse tech driven deisgn studio. Built in amsterdam is waar ze is afgestuurd
 Werkt met veel animaties: Scroll, slides mouse input etc...
