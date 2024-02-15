@@ -37,8 +37,7 @@ Met deze attributen hamerde ze op het toegankelijk maken van carrousels. Zo zei 
 
 Het was super interessant om al deze kleine dingen te weten te komen, veel wist ik al wel, maar het gebruik ervan heb ik noot echt geëxploreerd. Hieronder lees je wat ik meeneem van deze gastles tijdens de minor "webdesign & development".
 
-
-
+## 
 
 
 
