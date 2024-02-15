@@ -71,6 +71,33 @@ Is voor screen-readers heel belangrijk om te begrijpen wat de opbouw is van je i
 - skip to content button
 - autoplay carousels moeten gepauzeerd kunnen worden
 
+# Fenna de Wilde
+- Baan: creative front-end developer
+- werk: https://bakkenbaeck.com/
+- Expertise: Scroll animaties, mouse inputs & toegankelijkheid
+- Thema: Toegankelijkheid
+- Kleur: HTML
+
+### Besproken thema's:
+- Focus state
+- Aria attributes
+- Toegankelijk carousels
+- Focus guards
+- Kleurencontrasten
+- Lettergroottes
+- Lijnlengtes
+- ALT-texten
+
+
+In de tweede "Weekly Nerd" sessie hadden we Fenna de Wilde te gast, een super talent volle en jonge "creative front-end developer" zoals ze zich zelf noemt. het "creative" komt vooral omdat ze volgens haar: "vaak bij het design proces, mijn kennis kan delen over hoe een uiteindelijk design zou kunnen worden". Ze is afgestudeerd aan Hogeschool van Amsterdam en heeft daar haar stage kunnen afronden bij ["Build in Amsterdam"](https://www.buildinamsterdam.com/) en deelde met ons een aantal vergeten inzichten,  die we veel in onze minor vaak horen maar in het echte werk nog wel eens wordt vergeten: toegankelijkheid binnen een website.
+
+Tjdens de gastles van Fenna benadrukte hoe belangrijk het is om websites en apps toegankelijk te maken voor iedereen, dus niet alleen voor mensen zonder beperkingen. Ze gaf ons handige tips, zoals het gebruiken van focus states voor mensen die een toetsenbord gebruiken en het toevoegen van Aria-attributen om de boel toegankelijker te maken voor mensen die een screenreader gebruiken.
+
+
+
+Een van de dingen waar ze echt op hamerde, was het maken van toegankelijke carrousels. Dat betekent dat je de HTML-code goed in elkaar zet en ervoor zorgt dat alles duidelijk is, ook voor mensen die geen plaatjes kunnen zien. Verder legde ze uit waarom het belangrijk is om goede kleurcontrasten en lettergroottes te gebruiken, en hoe je dat allemaal kunt testen.
+
+Het was echt eye-opening om te horen hoeveel kleine dingen je kunt doen om je website of app toegankelijker te maken. Ik ben zeker van plan om deze tips toe te passen in mijn eigen projecten, want uiteindelijk wil je dat iedereen kan genieten van wat je maakt, toch?
 
 
 
