@@ -1,6 +1,6 @@
 # Weekly nerd: Fenna de Wilde
 - Baan: creative front-end developer
-- werk: https://bakkenbaeck.com/
+- Werk: https://bakkenbaeck.com/
 - Expertise: Scroll animaties, mouse inputs & toegankelijkheid
 - Thema: Toegankelijkheid
 - Kleur: HTML
