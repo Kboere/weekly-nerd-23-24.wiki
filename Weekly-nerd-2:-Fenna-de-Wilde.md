@@ -44,6 +44,16 @@ Het feit dat veel van dit soort attributen en functies eigenlijk worden vergeten
 
 Attributen waar ik meer mee wil gaan doen zijn voornamelijk gebaseerd om gebruikers met een screenreader, ik denk dat dit een hele interessant invalshoek kan zijn en waar je veel van kunt gaan leren en verder kunt gebruiken in het professionele leven! De Aria-attributen zijn dus zeker  elementen waarbij ik vanaf nu beter ga opletten om het voor de screenreader juist te kunnen maken!
 
+### De volgende Aria-attributen en andere screenreader functies neem ik mee:
+* Aria-label
+* Aria-labelledby 
+* Aria-controle
+* Aria-live
+* Aria-atomic
+* Aria-expanded
+* Role=""
+* Roledescription=""
+
 
 
 
