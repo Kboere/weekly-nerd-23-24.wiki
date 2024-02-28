@@ -19,6 +19,14 @@ https://www.interphygital.nl/3D-view
 try then succeed or fail and that the new truth, maar tijdens het "tryen" moet je ook kunnen reflecteren
 en zo is het oneindige cirkel.
 
+## in het kort
+creëer je eigen ecosysteem:
+- van localhost naar in onder 5 minuten
+- blijf zo veel mogelijk bij core technologies (typescript over jsx (react))
+- create tools that support personal workflow
+
+development != effienciy / cost
+
 
 
 
