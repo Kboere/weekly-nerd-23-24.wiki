@@ -1,1 +1,0 @@
-# Weekly nerd 1: Kilian Valkhof
