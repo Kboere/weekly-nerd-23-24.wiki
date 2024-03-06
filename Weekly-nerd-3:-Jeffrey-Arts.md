@@ -1,4 +1,4 @@
-# Weekly nerd 1: Jeffrey Arts
+# Weekly nerd 3: Jeffrey Arts
 
 achtergrond: frontend devlopemnt, bachelor: product design
 
