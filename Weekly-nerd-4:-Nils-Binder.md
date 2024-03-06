@@ -4,7 +4,9 @@ nils werkt bij 9elements en is een webdesign en developer met veel CSS ervaring
 plaats: bochum bij dortmund
 Vind origami super leuk/addiction
 
-Thema: CSS
+CSS
+
+Thema: optional column techniek
 
 Quote: we want to control everything on the web
 
@@ -42,7 +44,7 @@ margin-inline: max(1.5rem, ((100% - 75rem) /2));
 }
 ```
 ## figma
-Is een hele handige tool om te designen. 
+Is een hele handige tool om te designen. vanaf het begin af hoop je het communications team een hand te geven naar waar je naartoe wil gaan.
 
 units in figma zijn meestal "PX" maar in dev mode kun je naar rem of %
 daar tegen over heb je in CSS:
@@ -68,11 +70,4 @@ met grid kun je dus ook bepalen welke column belangrijker zijn dan andere.
 
 dasruhrgebiet.de voor hoe deze techniek gebruikt wordt op verschillende breedtes bekijken
 https://bryck.com/ is nog een goed voorbeeld van hoe je met columns kunt werken.
-
-
-
-
-
-
-
 
