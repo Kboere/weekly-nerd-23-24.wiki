@@ -8,7 +8,7 @@ CSS
 
 Thema: optional column techniek
 
-Quote: we want to control everything on the web
+Quote: "We want to control everything on the web"
 
 ### 3 platform bij 9elements:
 - communication design: zijn non-coding designers
