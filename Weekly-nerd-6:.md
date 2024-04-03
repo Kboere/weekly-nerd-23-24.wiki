@@ -3,7 +3,7 @@
 Namen: Mariek & Pim 
 Jobs: Onderzoeker (oud-student) & Mede-oprichter (content gericht)
 Thema: Accessibility
-Werk: Digitaal toegankelijk
+Werk: Digitaal Toegankelijk
 
 Qoute: Wij willen het echt een stukje inclusiever maken!
 
@@ -15,4 +15,35 @@ Situationele/tijdelijke beperking zijn ook vaak omhandig. vaak kun je dan even n
 Permanente beperking maakt iemand uniek maar heeft zo z'n nadelen. het web is niet accessible voor velen, en dat moet veranderen
 
 Stel jezelf de vraag wie of wat sluit jij buiten als je en project begint? is dat het idee of moet je jouw ontwerp en project dus aanpassen?
+
+## Wat is digital toegankelijheid?
+
+WCAG zijn richtlijnen om digitale producten te bouwen (webcontent)
+- hun testen op 50 criteria maar er zijn er meer 
+- 4 hoofdontwerpen (P.o.U.R)
+  - perceivable
+  - operarable
+  - understandable
+  - robust
+
+### audio control
+bij geluid langer dan 3 sec kunnen pauzeren anders irritant voor diegene die een screen reader hebben.
+
+### no keyboard trap
+het niet door kunnnen navigeren dat je niet meer kunt tabben binnen een website. denk aan een formulier waar je niet meer uitkomt.
+
+### Pasue, Stop & Hide
+alle bewegende knipperende scrollende elementen die automatischt starten langer dan 5 seconden duren en parallel aan de andere content getoond wordt moet gepauzer of getsoptp kunnen worddne
+
+### Three flashes or be;lowe Threshold
+geen enklee element zou meer dan 3 keer of eer binnen een seconden flitsen. denk aan reclame blokken
+
+## Tips
+Kan de content worden waargenomen door iedereen?
+kan de content door iedereen gebruikt worden, denk aan met het toetsenbord? navigeerbaar? zoek functie? is doel van link duidelijk? "lees hier"??
+Kan iedereen de content begrijpen? staat de taal op het nederlands anders
+Is de techniek achter je product semantisch opgebouwd? screenreaders gaan hier anders neit goe dop
+
+Luister zelf eens met een screenreader. ingebouwd in je mac of windows
+Of tab door je website en test je doelgroep is nummer 1 misschien wel.
 
