@@ -6,22 +6,22 @@
 
 ##thema: probeer zo min mogelijk JS te gebruiken.
 
-the rule of least power:
-kies the programmeertaal dei het moinst kan maar net genoeg kan voor wat jij wil.
+Weekly nerd samenvatting
+In het allereerste college van de Weekly Nerd staat Killian Valkhof centraal. Met zijn veelzijdige expertise in codering en browsers heeft hij een opmerkelijke bijdrage geleverd aan de ontwikkeling van de online wereld. Zijn creatie, Polypane, biedt ontwikkelaars een handige tool voor testdoeleinden. Hier volgt een overzicht van enkele functies van Polypane:
+1. Multifunctionele Browser: Polypane dient als een veelzijdige browser speciaal ontworpen voor ontwikkelaars.
+2. Testomgeving: Ontwikkelaars kunnen verschillende aspecten van hun websites en applicaties testen in Polypane, waardoor het ontwikkelingsproces wordt gestroomlijnd.
+3. Responsiviteit: Polypane maakt het mogelijk om responsieve ontwerpen te optimaliseren en te testen op verschillende schermformaten en apparaten.
+4. Efficiëntie: Met Polypane kunnen ontwikkelaars efficiënter werken door een geïntegreerde set van tools en functies.
 
-Met JS kun je ook te grootte bestanden sturen, denk aan icon sets frameworks. wachten op dowlads duurt lang en kan falen als je bijvoorbeeld onder een tunnel rijdt. CSS en HTML zijn in dat opzicht sneller.
+In de digitale wereld draait het eigenlijk om slimme keuzes maken. Zoals Killian zegt: de "rule of least power" is om de minst complexe programmeertaal te gebruiken die nog steeds voldoet aan je behoeften voor wat je wil gaan bouwen. JavaScript biedt bijvoorbeeld handige functionaliteit, maar het wachten op downloads van grootte JS-bestanden kan traag zijn en zelfs mislukken onder bepaalde omstandigheden, denk bijvoorbeeld aan het rijden onder een tunnel, terwijl CSS en HTML vaak snellere alternatieven zijn. Ontwikkelaars zijn gelukkig steeds meer gericht op de behoeften van gebruikers, wat resulteert in betere digitale ervaringen. Het goede nieuws is ook dat wat je eenmaal hebt geleerd hebt om te bouwen niet verloren gaat, maar bedenk wel dat er altijd mogelijke snellere methoden beschikbaar zijn voor het bouwen van nieuwe sites/apps.
 
-in de afgelopen jaren zijn developers meer aan het luisteren naar gebruikers.
 
-Als je iets geleerd heb om te bouwen hoef je het niet opnieuw te leren in een browser (browser specific), die functie blijft namelijk bestaan.
-neemt niet weg dat er ondertussen wel andere methodes zijn die je sneller kunnne helpen met het bouwen van iets nieuws.
+Input Types
+Vervolgens sprak Killian over een aantal input types waarmee je kunt werken en er zaten er 2 tussen waarvan ik het bestaan niet wist. Hieronder dus wat voorbeelden van hoe input types kunt gebruiken:
 
-## input types
+custom toggles/switches
+checkbox vervangen met een switch: kan gebouwd wordenmet een NPM package of react, want dat is makkelijk. Maar niet altijd de beste manier. Andere manier is HTML & CSS: belangrijk!: appearance: none, zorgt ervoor dat er de "standard" checkbox te custom mizen valt. met een pseudo-element kun je dan een switch maken zoals een ::before
 
-### custom toggles/switches
-- checkbox vervangen met een switch: kan gebouwd wordenmet een NPM package of react, want dat is makkelijk. Maar niet altijd de beste manier. Andere manier is HTML & CSS: belangrijk!: appearance: none, zorgt ervoor dat er de "standard" checkbox te custom mizen valt. met een pseudo-element kun je dan een switch maken zoals een ::before
-
-```css
 input{
 appearance: none;
 position: relative;
@@ -33,92 +33,100 @@ content: "";
 position: absolute;
 etc..;
 }
-```
+
 veel gebruikte css voor input is
-- :checked
-- :focus
+* :checked
+* :focus
+Een nieuwe methode is “input:focus-visible”. Dit geldt als je geen interactie hebt met je muis maar met je keyboard bijvoorbeeld. Met een “outline” kun je aangeven waar je bent bijvoorbeeld.
 
-nieuwe methode is input:focus-visible geldt als je geen interactie hebt met je muis maar spatie bijvoorbeeld. met outline kun je aangevebn waar je bent bijvoorbeeld.
+Met safari kun je nu ook dit doen. Deze nieuw methode om ipv een checkbox een switch te krijgen, zal dus niet voor chrome werken. Hierbij Gata het om de “switch” parameter.
 
-met safari kun je nu ook dit doen
-```html
-<input typ="checkbox" switch />
-```
-een nieuw methode om ipv een checkbox een switch te krijgen, zal dus niet voor chrome werken.
-- input::thumb: het rondje 
-- input::track: de achtegrond
+<input type="checkbox" switch />
 
-### datalist element
+datalist element
+
 een soort zoekveld en optie lijst in 1 voor een input veld.
-```html
 <input list="id-hier"/>
 <datalist id="id-hier">
 <option></option
 <option></option
 <option></option
 </datalist
-```
 
-### Colorpickers
-```html
+Colorpickers
+
 <input type="color"/>
-```
 
-fun-fact
-Alle browser kiezen een aantal actiegebieden dat ze met bepaalde punten bezig gaan, meestal om de 3 jaar.
+fun-fact Alle browser kiezen een aantal actiegebieden dat ze met bepaalde punten bezig gaan, meestal om de 3 jaar.
 
-## in-page transitions
-JQuery was een framework hoe je gemakkelijk elementen kon vinden en er dan wat mee doen. nadeel is dat het vele JS regels nodig heeft. daartegenover staat CSS met: scroll-behaviour: smooth; 1 regel en de browser kan dit dus ook veel sneller.
 
-In JS kan dit ook: 
-```JS
+in-page transitions
+
+JQuery is een framework waarmee je gemakkelijk elementen kon vinden en er dan wat mee doen een groot nadeel is dat het vele JS regels nodig heeft. Daarom kun je met CSS in 1 regel hetzelfde doen door: scroll-behaviour: smooth; te gebruiken. 1 regel en de browser kan dit dus ook veel sneller.
+
+In JS kan dit ook:
 window.scrollTo({
 top: 1000;
 behaviuor: smooth;})
-```
 
-Wat als mensen niet tegen dit scrollen kunnen?
-hiervoor hebben ze met CSS een @media en prefers-reduces-motion: no-preference dan op html elemnet behaviour: smooth.
+Maar wat als mensen niet tegen dit scrollen kunnen? hiervoor bestaat in CSS een @media en prefers-reduces-motion: no-preference. Hierbij kun je dus bepaalde elementen aanroepen en eggen dat ze geen animatie of transition mogen hebben.
 
-CSS regel voor afstand van top naar gescrollde element is:
-scroll-margin-top: 100px;
+Om ervoor te zorgen dat je met CSS “100px” boven het geschoolde element wilt uitkomen gebruik je:scroll-margin-top: 100px; Het stopt dus 100px voordat de bovenkant is bereikt, handig als je daar een header bijvoorbeeld hebt.
 
-stopt dus 100px voordat de bovenkant is bereikt, handig als je daar een header bijvoorbeeld hebt.
 
-en :target pseudo-class kan aangeven of je ook naar het juiste element kijkt met outline en transition. 
+carousels/sliders
 
-voor elementen die even moeten blijven staan kun je position sticky gebruiken. deze blijven staan als ie aan de top staat als je op dat onderdeel bent gescrollt. en met top: 50% kun je hem halverwege vastzetten bijvoorbeeld. de parent moet dus een relative krijgen en het elemnt dat sticky moet blijven geef je sticky.
 
-## carousels/sliders
-Met CSS kun je scroll-snap gebruiken. scroll-snap-type: x mandatory op parent element & op child-elementen scroll-snap-align: start 
+In plaats van JavaScript te gebruiken kun je met CSS, een overflow en scroll-snap gebruiken om een slider te maken. scroll-snap-type: x mandatory op het parent element & op child-element scroll-snap-align: start. Of een ander voorbeeld:  .slider {
+  width: 300px;
+  text-align: center;
+  overflow: hidden;
+}
 
-## accordions
-accordions laten niet in 1 keer allemaalt tekst zien. met Details en summary kun je dit mooier oplossen.
+.slides {
+  display: flex;
+  
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
 
-<details open>
-<summary>dit is in eerste instanbtie zichtbaar</summary>
-<p> dit nog niet totdat je klikt op de summary </p>
-</details
+.slides > div {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: 300px;
+  height: 300px;
+  margin-right: 50px;
+  border-radius: 10px;
+  background: #eee;
+  transform-origin: center center;
+  transform: scale(1);
+  transition: transform 0.5s;
+  position: relative;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+}
 
-summary::marker kun je ook gebruiken met icons: content: 'icon hier';
-[open]summary::marker{ content: 'icon hier'} voor als de accordion open gaat kun je de icon veranderen.
+accordions
 
-De <dialog> methiode heeft wel JS nodig, en is ook vrij nieuw met HTML. is een nieuwe manier voor Alert bijvoorbeeld. Nadeel aan alert is dat JS niet meer draait totdat je op ja of nee hebt geklikt. Dialog verhelpt dit aan laat JS nog wel draaien. hoe doe je dit:
+accordions laten niet in 1 keer allemaal tekst zien. Met Details en summary kun je dit bijvoorbeeld mooier oplossen. 
 
-<dialog>
-<form methode="dialog">
-h1> title van box</h1>
-<button>close</button>
-</form>
-<?dialog
+▼ Dit is dan in eerste instantie zichtbaar en als je klikt op deze tekst:
+Dan wordt deze regel ook zichtbaar
 
-<button onclick="$$('dialog').showmodal()">show the dialog</button
-Zorgt ervoor dat dit de aller bovenste layer wordt ook wel de "Top-layer", z-index zal dus ook niks doen dan.
 
-je kunt dus ook door middel van dialog:backdrop een achtergrond maken met CSS: backdrop:filter: blur(4px) en background: #fff;
-Buiten the dialog klikken zorgt er niet voor dat ie weggaat daar heb je nog wel JS voor nodig.
+summary::marker kun je ook gebruiken met icons voor als de accordion open gaat kun je de icon veranderen:
 
-## Container Queries
+content: 'icon hier'; 
+[open]summary::marker{ content: 'icon hier'} 
+
+Container Queries
+
 zijn soort van media-queries maar dan niet op hoe breed of hoog je window is maar op element niveau.
+
 
 
