@@ -87,7 +87,10 @@ Hieronder zie je een voorbeeld van hoe de grid methode werkt op responsiveness: 
 
 dasruhrgebiet.de 
 
+1200px en erboven:
 ![vbc-1](https://github.com/Kboere/weekly-nerd-23-24/assets/112857604/648283f7-d187-4687-acf4-a18a6a2fcbb9)
+
+alles onder 1200px:
 ![vbc-2](https://github.com/Kboere/weekly-nerd-23-24/assets/112857604/b2871a43-82b0-4d94-91c0-122b1bd7e6de)
 
 
